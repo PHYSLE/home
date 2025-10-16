@@ -1,0 +1,46 @@
+@font-face {
+  font-family: "logo";
+  src:
+    local("logo"),
+    url("../assets/PlatinumHubCaps.ttf"),
+}
+
+html, body {
+    background-color: black;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:14px;
+}
+
+h1 {
+    margin:0px;
+    padding-left:20px;
+    font-family: logo;
+    font-weight: normal;
+    font-size: 60px;
+}
+
+#app {
+    padding:20px;
+}
+
+.flex {
+
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    border:1px solid #777;
+    margin:20px;
+    padding:20px;
+    width:310px;
+}
+
+.card img {
+    width:100%;
+}
+
+.footer {
+    padding-left:20px;
+}
